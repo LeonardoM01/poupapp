@@ -1,0 +1,19 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+  gap: 40px;
+}
+
+.container p {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    color: var(--secondary-income);
+    line-height: 125%;
+    text-align: center;
+    gap: 8px;
+}
