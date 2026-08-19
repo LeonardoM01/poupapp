@@ -1,6 +1,6 @@
 import { IconSavings } from '../Icons';
-import Typography from '../Typography';
 import styles from './savingstatus.module.css';
+import ProgressBar from '../ProgressBar';
 
 const SavingsStatus = ({ percent }) => {
   return (
@@ -8,6 +8,7 @@ const SavingsStatus = ({ percent }) => {
       <p className={styles.title}>
         <IconSavings /> Economizar
       </p>
+      <ProgressBar percent={percent} />
     </div>
   );
 };
