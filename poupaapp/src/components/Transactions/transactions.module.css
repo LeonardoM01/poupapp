@@ -1,0 +1,23 @@
+.list {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    margin-bottom: 48px;
+}
+
+.list li {
+    margin-bottom: 16px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--neutral-header);
+}
+
+.list li:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.actions {
+    display: flex;
+    justify-content: center;
+}
